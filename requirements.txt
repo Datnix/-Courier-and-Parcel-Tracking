@@ -1,0 +1,11 @@
+psycopg[binary]
+python-dotenv
+gradio
+pandas
+numpy
+sqlalchemy
+bcrypt
+plotly
+fastapi
+uvicorn
+python-multipart

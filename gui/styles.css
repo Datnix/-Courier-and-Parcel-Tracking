@@ -1,0 +1,80 @@
+/* Courier and Parcel Tracking | Sky / Navy / Teal */
+:root { color-scheme: light; }
+.gradio-container, .gradio-container.dark {
+    --body-background-fill: #f0f6fd;
+    --body-text-color: #142d49;
+    --body-text-color-subdued: #536b83;
+    --background-fill-primary: #ffffff;
+    --background-fill-secondary: #edf5fc;
+    --block-background-fill: #ffffff;
+    --block-border-color: #dce8f4;
+    --block-label-text-color: #294763;
+    --block-title-text-color: #294763;
+    --input-background-fill: #f7fbff;
+    --input-border-color: #caddeb;
+    --input-border-color-focus: #0284c7;
+    --input-text-color: #142d49;
+    --button-primary-background-fill: linear-gradient(115deg,#0369a1,#0284c7 58%,#0e7490);
+    --button-primary-text-color: #ffffff;
+    --button-secondary-background-fill: #e7f4ff;
+    --button-secondary-text-color: #075985;
+    background: #f0f6fd !important;
+    color: #142d49;
+    max-width: 1440px !important;
+    margin: 0 auto !important;
+    padding: 24px clamp(12px,3vw,42px) !important;
+}
+#portal-topbar { align-items:center; margin-bottom: 12px; }
+.brand { display:flex; align-items:center; gap:12px; color:#183b5b; }
+.brand-mark { display:grid; place-items:center; width:48px; height:48px; border-radius:15px; background:linear-gradient(140deg,#0369a1,#22b3ce); color:white; font-size:29px; font-weight:800; box-shadow:0 6px 16px #0284c72b; }
+.brand-name { font-size:clamp(16px,2vw,22px); font-weight:800; line-height:1.25; letter-spacing:-.4px; }
+.brand-caption { font-size:10px; font-weight:700; letter-spacing:1.8px; color:#56748e; margin-top:4px; }
+#portal-hero { background:radial-gradient(ellipse at 95% 0%,#168fba 0%,transparent 48%),linear-gradient(120deg,#102b4b,#164e75); border-radius:22px; padding:clamp(20px,3vw,36px); align-items:center; box-shadow:0 12px 28px #163e6220; margin-bottom:12px; }
+.hero-copy { color:#fff; animation:portal-enter .45s ease-out both; }
+.hero-eyebrow { font-size:11px; letter-spacing:2px; color:#9ee5f8; font-weight:800; margin-bottom:12px; }
+.hero-copy h1 { color:white !important; font-size:clamp(25px,4vw,43px); letter-spacing:-1.2px; line-height:1.12; margin:0 0 10px; font-weight:800; }
+.hero-copy p { color:#d0e9f7; font-size:14px; margin:0; }
+#user-card { border:1px solid #d4e9f6; background:#f5fbff !important; border-radius:14px; padding:10px; }
+#portal-tabs { background:#fff; border:1px solid #dce8f4; border-radius:20px; padding:12px; box-shadow:0 6px 22px #254d7410; }
+#portal-tabs [role="tab"] { border-radius:11px; color:#42627f; font-weight:700; padding:12px 18px; transition:background .2s,color .2s; }
+#portal-tabs [role="tab"][aria-selected="true"] { color:#075985 !important; background:#dff2ff !important; box-shadow:inset 0 -3px #0284c7; }
+.gradio-container button:not([role="tab"]), .gradio-container a[role="button"] { border-radius:11px !important; font-weight:650; min-height:42px; transition:transform .18s ease,box-shadow .18s ease,filter .18s ease !important; }
+.gradio-container button.primary { background:linear-gradient(115deg,#0369a1,#0284c7 58%,#0e7490) !important; color:#fff !important; border:0 !important; box-shadow:0 5px 14px #0284c72c; }
+.gradio-container button.secondary { background:#e7f4ff !important; color:#075985 !important; border:1px solid #cde5f5 !important; }
+@media (hover:hover) {
+ .gradio-container button:not([role="tab"]):not(:disabled):hover { transform:translateY(-2px); box-shadow:0 8px 18px #07598525; filter:brightness(1.06); }
+ #portal-tabs [role="tab"]:hover { background:#edf7ff; }
+ .kpi-card:hover { transform:translateY(-3px); box-shadow:0 10px 24px #234a711b; }
+}
+.gradio-container button:not([role="tab"]):not(:disabled):active { transform:scale(.97); }
+.gradio-container :is(button,input,textarea,select):focus-visible { outline:2px solid #0284c7; outline-offset:2px; }
+.gradio-container input:not([type="checkbox"]):not([type="radio"]), .gradio-container textarea { border-radius:10px !important; transition:border-color .2s,box-shadow .2s; }
+.gradio-container input:focus, .gradio-container textarea:focus { box-shadow:0 0 0 3px #38bdf833; }
+.kpi-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; padding:5px 0 16px; }
+.kpi-card { --card-accent:#0284c7; background:linear-gradient(150deg,#fff,#f2f8ff); border:1px solid #dce8f4; border-top:4px solid var(--card-accent); border-radius:16px; padding:18px; min-width:0; box-shadow:0 4px 14px #254d7410; transition:transform .2s,box-shadow .2s; animation:portal-enter .35s ease-out both; }
+.kpi-card.cyan { --card-accent:#0891b2; } .kpi-card.green { --card-accent:#059669; } .kpi-card.violet { --card-accent:#6366f1; }
+.kpi-label { color:#43627d; font-size:13px; font-weight:700; }
+.kpi-value { color:#173450; font-size:clamp(25px,3.5vw,36px); font-weight:800; margin:8px 0; line-height:1.1; letter-spacing:-.8px; }
+.kpi-note { color:#536b83; font-size:12px; }
+.portal-panel { background:#fff; border:1px solid #deebf5; padding:16px; border-radius:16px; }
+.portal-footer { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; padding:18px 4px; color:#526e87; font-size:11px; font-weight:600; letter-spacing:.5px; }
+@keyframes portal-enter { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+@media(max-width:850px) { .kpi-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:430px) { .kpi-grid { grid-template-columns:1fr; } #portal-tabs { padding:6px; } }
+@media(prefers-reduced-motion:reduce) { .gradio-container *, .gradio-container *::before, .gradio-container *::after { animation:none !important; transition:none !important; } }
+#shipping-quote textarea, #shipping-quote input { color:#0369a1 !important; font-size:clamp(19px,2.7vw,30px) !important; font-weight:800; background:#eaf7ff !important; }
+
+/* High-contrast tables, in either browser theme. */
+.gradio-container, .gradio-container.dark {
+ --table-text-color:#15344f; --table-even-background-fill:#ffffff;
+ --table-odd-background-fill:#eff7fd; --table-border-color:#d5e5f1;
+ --table-row-focus:#dbeafe; --border-color-primary:#d5e5f1;
+}
+.gradio-container table {background:#fff!important;color:#15344f!important;}
+.gradio-container table :is(th,td) {color:#15344f!important;border-color:#d5e5f1!important;}
+.gradio-container table th {background:#e1f0fc!important;}
+.gradio-container table td {background:#fff!important;}
+.gradio-container table tbody tr:nth-child(even) td {background:#f0f7fd!important;}
+.gradio-container table tbody tr:hover td {background:#dff1ff!important;}
+.gradio-container table :is(input,textarea) {color:#15344f!important;background:#fff!important;}
+.gradio-container .portal-panel {color:#15344f!important;}
